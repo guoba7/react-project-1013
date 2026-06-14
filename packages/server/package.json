@@ -1,0 +1,24 @@
+{
+  "name": "@guoba7/server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "dependencies": {
+    "ai": "^6.0.204",
+    "connect-timeout": "^1.9.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.42.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
