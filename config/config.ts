@@ -9,7 +9,7 @@ export default {
     type: 'none', // all
     exclude: []
   },
-  publicPath: '/react-project-guoba7/',
+  publicPath: '/react-project-1013/',
   history: {
     type: 'hash'
   },
@@ -46,7 +46,7 @@ export default {
     },
     {
       title: 'GitHub',
-      path: 'https://github.com/bigbear0618/react-project-changfeng'
+      path: 'https://github.com/guoba7/react-project-1013'
     }
   ],
   menus: {

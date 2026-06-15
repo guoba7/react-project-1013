@@ -1,7 +1,7 @@
 ---
 title: 首页
 hero:
-    image: /react-project-guoba7/react.png
+    image: /react-project-1013/react.png
     desc: '企业级React 业务通用Hooks库'
     actions:
       - text: 指南
