@@ -1,6 +1,6 @@
 import Mock from 'mockjs'
 import React from 'react'
-import { useRequest, clearCache, useBoolean } from 'changfeng-hooks'
+import { useRequest, clearCache, useBoolean } from 'guoba7-hooks'
 import { message } from 'antd'
 
 async function getArticle(): Promise<{ data: string; time: number }> {

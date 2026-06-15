@@ -1,7 +1,7 @@
-import { useBoolean } from 'changfeng-hooks'
+import { useBoolean } from 'guoba7-hooks'
 import Mock from 'mockjs'
 import React from 'react'
-import { useRequest } from 'changfeng-hooks'
+import { useRequest } from 'guoba7-hooks'
 
 async function getArticle(): Promise<{ data: string; time: number }> {
   console.log('cacheKey-staleTime')

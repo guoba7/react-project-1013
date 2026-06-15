@@ -5,7 +5,7 @@
 
 import { message } from 'antd'
 import React, { useState } from 'react'
-import { useRequest } from 'changfeng-hooks'
+import { useRequest } from 'guoba7-hooks'
 
 function editUsername(username: string): Promise<void> {
   return new Promise((resolve, reject) => {

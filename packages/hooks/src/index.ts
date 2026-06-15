@@ -15,6 +15,7 @@ import useLocalStorageState from './useLocalStorageState'
 import useEventListener from './useEventListener'
 import useDocumentVisibility from './useDocumentVisibility'
 import useScroll from './useScroll'
+import useRequest, { clearCache } from './useRequest'
 
 export {
   useToggle,
@@ -32,5 +33,7 @@ export {
   useLocalStorageState,
   useEventListener,
   useDocumentVisibility,
-  useScroll
+  useScroll,
+  useRequest,
+  clearCache
 }
