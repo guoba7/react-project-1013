@@ -31,7 +31,7 @@ let historyMessages = []
 // 历史对话总结
 let summarizeContent = ''
 
-router.get('/api/remomend', (req, res) => {
+router.get('/api/recommend', (req, res) => {
   console.log(req.query)
   let { startNum, pageSize } = req.query || {}
 
